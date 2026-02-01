@@ -1,0 +1,176 @@
+[ {
+  "baseItem" : {
+    "id" : "_2EP3wP3gEfCSuNPgWG1-bg",
+    "version" : "0.1",
+    "type" : "job"
+  },
+  "relatedItems" : [ {
+    "id" : "SOUGUIETL:_4osHQP3cEfCSuNPgWG1-bg",
+    "version" : "Latest",
+    "type" : "job"
+  }, {
+    "id" : "SOUGUIETL:_7v-uoP6oEfCSuNPgWG1-bg",
+    "version" : "Latest",
+    "type" : "job"
+  }, {
+    "id" : "SOUGUIETL:_ki3u4P3kEfCSuNPgWG1-bg",
+    "version" : "Latest",
+    "type" : "job"
+  }, {
+    "id" : "SOUGUIETL:_opuloP3bEfCSuNPgWG1-bg",
+    "version" : "Latest",
+    "type" : "job"
+  }, {
+    "id" : "SOUGUIETL:_rwD44P3lEfCSuNPgWG1-bg",
+    "version" : "Latest",
+    "type" : "job"
+  }, {
+    "id" : "SOUGUIETL:_urtcgP6nEfCSuNPgWG1-bg",
+    "version" : "Latest",
+    "type" : "job"
+  } ]
+}, {
+  "baseItem" : {
+    "id" : "_4osHQP3cEfCSuNPgWG1-bg",
+    "version" : "0.1",
+    "type" : "job"
+  },
+  "relatedItems" : [ {
+    "id" : "_LpPAAP3dEfCSuNPgWG1-bg",
+    "version" : "Latest",
+    "type" : "property"
+  }, {
+    "id" : "_d6DW4P3bEfCSuNPgWG1-bg",
+    "version" : "Latest",
+    "type" : "property"
+  }, {
+    "id" : "_LpPAAP3dEfCSuNPgWG1-bg - metadata",
+    "version" : "Latest",
+    "type" : "schema"
+  } ]
+}, {
+  "baseItem" : {
+    "id" : "_7v-uoP6oEfCSuNPgWG1-bg",
+    "version" : "0.1",
+    "type" : "job"
+  },
+  "relatedItems" : [ {
+    "id" : "_Z5BbQP6oEfCSuNPgWG1-bg",
+    "version" : "Latest",
+    "type" : "property"
+  }, {
+    "id" : "_d6DW4P3bEfCSuNPgWG1-bg",
+    "version" : "Latest",
+    "type" : "property"
+  }, {
+    "id" : "_Z5BbQP6oEfCSuNPgWG1-bg - metadata",
+    "version" : "Latest",
+    "type" : "schema"
+  } ]
+}, {
+  "baseItem" : {
+    "id" : "_81poUP7LEfCSuNPgWG1-bg",
+    "version" : "0.1",
+    "type" : "job"
+  },
+  "relatedItems" : [ {
+    "id" : "_8XMNwP3mEfCSuNPgWG1-bg",
+    "version" : "Latest",
+    "type" : "property"
+  }, {
+    "id" : "_d6DW4P3bEfCSuNPgWG1-bg",
+    "version" : "Latest",
+    "type" : "property"
+  }, {
+    "id" : "_8XMNwP3mEfCSuNPgWG1-bg - Dim_Client",
+    "version" : "Latest",
+    "type" : "schema"
+  }, {
+    "id" : "_d6DW4P3bEfCSuNPgWG1-bg - Entete_vente_SA",
+    "version" : "Latest",
+    "type" : "schema"
+  } ]
+}, {
+  "baseItem" : {
+    "id" : "_HpbMcP3mEfCSuNPgWG1-bg",
+    "version" : "0.1",
+    "type" : "job"
+  },
+  "relatedItems" : [ ]
+}, {
+  "baseItem" : {
+    "id" : "_ki3u4P3kEfCSuNPgWG1-bg",
+    "version" : "0.1",
+    "type" : "job"
+  },
+  "relatedItems" : [ {
+    "id" : "_d6DW4P3bEfCSuNPgWG1-bg",
+    "version" : "Latest",
+    "type" : "property"
+  }, {
+    "id" : "_hrwX0P3kEfCSuNPgWG1-bg",
+    "version" : "Latest",
+    "type" : "property"
+  }, {
+    "id" : "_hrwX0P3kEfCSuNPgWG1-bg - metadata",
+    "version" : "Latest",
+    "type" : "schema"
+  } ]
+}, {
+  "baseItem" : {
+    "id" : "_opuloP3bEfCSuNPgWG1-bg",
+    "version" : "0.1",
+    "type" : "job"
+  },
+  "relatedItems" : [ {
+    "id" : "_9ku_8P3bEfCSuNPgWG1-bg",
+    "version" : "Latest",
+    "type" : "property"
+  }, {
+    "id" : "_d6DW4P3bEfCSuNPgWG1-bg",
+    "version" : "Latest",
+    "type" : "property"
+  }, {
+    "id" : "_9ku_8P3bEfCSuNPgWG1-bg - metadata",
+    "version" : "Latest",
+    "type" : "schema"
+  } ]
+}, {
+  "baseItem" : {
+    "id" : "_rwD44P3lEfCSuNPgWG1-bg",
+    "version" : "0.1",
+    "type" : "job"
+  },
+  "relatedItems" : [ {
+    "id" : "_d6DW4P3bEfCSuNPgWG1-bg",
+    "version" : "Latest",
+    "type" : "property"
+  }, {
+    "id" : "_poGt4P3lEfCSuNPgWG1-bg",
+    "version" : "Latest",
+    "type" : "property"
+  }, {
+    "id" : "_poGt4P3lEfCSuNPgWG1-bg - metadata",
+    "version" : "Latest",
+    "type" : "schema"
+  } ]
+}, {
+  "baseItem" : {
+    "id" : "_urtcgP6nEfCSuNPgWG1-bg",
+    "version" : "0.1",
+    "type" : "job"
+  },
+  "relatedItems" : [ {
+    "id" : "_X1PbEP6nEfCSuNPgWG1-bg",
+    "version" : "Latest",
+    "type" : "property"
+  }, {
+    "id" : "_d6DW4P3bEfCSuNPgWG1-bg",
+    "version" : "Latest",
+    "type" : "property"
+  }, {
+    "id" : "_X1PbEP6nEfCSuNPgWG1-bg - metadata",
+    "version" : "Latest",
+    "type" : "schema"
+  } ]
+} ]

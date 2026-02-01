@@ -1,0 +1,55 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<xmi:XMI xmi:version="2.0" xmlns:xmi="http://www.omg.org/XMI" xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance" xmlns:TalendMetadata="http://www.talend.org/metadata/connection/2010" xmlns:orgomg.cwm.resource.relational="http:///orgomg/cwm/resource/relational.ecore" xmlns:relational="http://www.talend.org/cwm/resource/relational/2010">
+  <TalendMetadata:DatabaseConnection xmi:id="_F47pwP3nEfCSuNPgWG1-bg" name="Sougui_DWH" id="_8XMNwP3mEfCSuNPgWG1-bg" label="Sougui_DWH" dataPackage="_F7P98P3nEfCSuNPgWG1-bg" DatabaseType="Microsoft SQL Server" DriverClass="net.sourceforge.jtds.jdbc.Driver" URL="jdbc:jtds:sqlserver://DESKTOP-LBCVIS5:1433/Sougui_DWH;" dbVersionString="JTDS" Port="1433" Username="sa" Password="enc:system.encryption.key.v1:8PDsP8nplJxGgihgC+pQWpm3AMMFaCwMAhkbPLUPqb34KMaw" ServerName="DESKTOP-LBCVIS5" DatasourceName="" FileFieldName="" SID="Sougui_DWH" SqlSynthax="" StringQuote="" NullChar="" DbmsId="id_MSSQL" ProductId="SQL_SERVER" AdditionalParams="" StandardSQL="true" SQLMode="false" UiSchema="">
+    <taggedValue xmi:id="_F47pwf3nEfCSuNPgWG1-bg" tag="Is Conn Need Reload" value="false"/>
+    <taggedValue xmi:id="_F5OksP3nEfCSuNPgWG1-bg" tag="package filter" value=""/>
+    <taggedValue xmi:id="_F5PLwP3nEfCSuNPgWG1-bg" tag="Status" value=""/>
+    <taggedValue xmi:id="_F5PLwf3nEfCSuNPgWG1-bg" tag="Version" value="0.1"/>
+    <taggedValue xmi:id="_F5PLwv3nEfCSuNPgWG1-bg" tag="Purpose" value=""/>
+    <taggedValue xmi:id="_F5PLw_3nEfCSuNPgWG1-bg" tag="Description" value=""/>
+    <taggedValue xmi:id="_F5PLxP3nEfCSuNPgWG1-bg" tag="Author" value=""/>
+    <taggedValue xmi:id="_F5PLxf3nEfCSuNPgWG1-bg" tag="otherParameter"/>
+    <taggedValue xmi:id="_F6M1EP3nEfCSuNPgWG1-bg" tag="DB ProductName" value="Microsoft SQL Server"/>
+    <taggedValue xmi:id="_F6M1Ef3nEfCSuNPgWG1-bg" tag="DB ProductVersion" value="14.00.2095"/>
+    <taggedValue xmi:id="_F6M1Ev3nEfCSuNPgWG1-bg" tag="DB IdentifierQuoteString" value="&quot;"/>
+    <parameters xmi:id="_F47pwv3nEfCSuNPgWG1-bg" key="CONN_PARA_KEY_USERNAME" value="sa"/>
+  </TalendMetadata:DatabaseConnection>
+  <orgomg.cwm.resource.relational:Catalog xmi:id="_F7P98P3nEfCSuNPgWG1-bg" name="Sougui_DWH" dataManager="_F47pwP3nEfCSuNPgWG1-bg">
+    <ownedElement xsi:type="orgomg.cwm.resource.relational:Schema" xmi:id="_F7P98f3nEfCSuNPgWG1-bg" name="db_accessadmin"/>
+    <ownedElement xsi:type="orgomg.cwm.resource.relational:Schema" xmi:id="_F7P98v3nEfCSuNPgWG1-bg" name="db_backupoperator"/>
+    <ownedElement xsi:type="orgomg.cwm.resource.relational:Schema" xmi:id="_F7P98_3nEfCSuNPgWG1-bg" name="db_datareader"/>
+    <ownedElement xsi:type="orgomg.cwm.resource.relational:Schema" xmi:id="_F7P99P3nEfCSuNPgWG1-bg" name="db_datawriter"/>
+    <ownedElement xsi:type="orgomg.cwm.resource.relational:Schema" xmi:id="_F7P99f3nEfCSuNPgWG1-bg" name="db_ddladmin"/>
+    <ownedElement xsi:type="orgomg.cwm.resource.relational:Schema" xmi:id="_F7P99v3nEfCSuNPgWG1-bg" name="db_denydatareader"/>
+    <ownedElement xsi:type="orgomg.cwm.resource.relational:Schema" xmi:id="_F7P99_3nEfCSuNPgWG1-bg" name="db_denydatawriter"/>
+    <ownedElement xsi:type="orgomg.cwm.resource.relational:Schema" xmi:id="_F7P9-P3nEfCSuNPgWG1-bg" name="db_owner"/>
+    <ownedElement xsi:type="orgomg.cwm.resource.relational:Schema" xmi:id="_F7P9-f3nEfCSuNPgWG1-bg" name="db_securityadmin"/>
+    <ownedElement xsi:type="orgomg.cwm.resource.relational:Schema" xmi:id="_F7P9-v3nEfCSuNPgWG1-bg" name="dbo">
+      <ownedElement xsi:type="relational:TdTable" xmi:id="_Og5xoP6WEfCSuNPgWG1-bg" name="Dim_Client" id="_Og5KkP6WEfCSuNPgWG1-bg" label="Dim_Client" tableType="TABLE">
+        <feature xsi:type="relational:TdColumn" xmi:id="_Og5xof6WEfCSuNPgWG1-bg" name="Client_ID" label="Client_ID" length="10" sourceType="INT IDENTITY" talendType="id_Integer" key="true" nullable="false">
+          <taggedValue xmi:id="_Og5xov6WEfCSuNPgWG1-bg" tag="Comment" value=""/>
+          <initialValue xsi:type="relational:TdExpression" xmi:id="_Og5xo_6WEfCSuNPgWG1-bg" language="COLUMN_DEF"/>
+          <sqlDataType xmi:id="_Og5xpP6WEfCSuNPgWG1-bg" name="INT IDENTITY" numericPrecisionRadix="10" javaDataType="4"/>
+        </feature>
+        <feature xsi:type="relational:TdColumn" xmi:id="_Og5xpf6WEfCSuNPgWG1-bg" name="Matricule_fiscal" label="Matricule_fiscal" length="50" sourceType="VARCHAR" talendType="id_String">
+          <taggedValue xmi:id="_Og5xpv6WEfCSuNPgWG1-bg" tag="Comment" value=""/>
+          <initialValue xsi:type="relational:TdExpression" xmi:id="_Og5xp_6WEfCSuNPgWG1-bg" language="COLUMN_DEF"/>
+          <sqlDataType xmi:id="_Og5xqP6WEfCSuNPgWG1-bg" name="VARCHAR" javaDataType="12" nullable="columnNullable"/>
+        </feature>
+        <feature xsi:type="relational:TdColumn" xmi:id="_Og5xqf6WEfCSuNPgWG1-bg" name="Nom" label="Nom" length="255" sourceType="VARCHAR" talendType="id_String">
+          <taggedValue xmi:id="_Og5xqv6WEfCSuNPgWG1-bg" tag="Comment" value=""/>
+          <initialValue xsi:type="relational:TdExpression" xmi:id="_Og5xq_6WEfCSuNPgWG1-bg" language="COLUMN_DEF"/>
+          <sqlDataType xmi:id="_Og5xrP6WEfCSuNPgWG1-bg" name="VARCHAR" javaDataType="12" nullable="columnNullable"/>
+        </feature>
+        <feature xsi:type="relational:TdColumn" xmi:id="_Og5xrf6WEfCSuNPgWG1-bg" name="Adresse" label="Adresse" length="500" sourceType="VARCHAR" talendType="id_String">
+          <taggedValue xmi:id="_Og5xrv6WEfCSuNPgWG1-bg" tag="Comment" value=""/>
+          <initialValue xsi:type="relational:TdExpression" xmi:id="_Og5xr_6WEfCSuNPgWG1-bg" language="COLUMN_DEF"/>
+          <sqlDataType xmi:id="_Og5xsP6WEfCSuNPgWG1-bg" name="VARCHAR" javaDataType="12" nullable="columnNullable"/>
+        </feature>
+      </ownedElement>
+    </ownedElement>
+    <ownedElement xsi:type="orgomg.cwm.resource.relational:Schema" xmi:id="_F7P9-_3nEfCSuNPgWG1-bg" name="guest"/>
+    <ownedElement xsi:type="orgomg.cwm.resource.relational:Schema" xmi:id="_F7P9_P3nEfCSuNPgWG1-bg" name="INFORMATION_SCHEMA"/>
+    <ownedElement xsi:type="orgomg.cwm.resource.relational:Schema" xmi:id="_F7P9_f3nEfCSuNPgWG1-bg" name="sys"/>
+  </orgomg.cwm.resource.relational:Catalog>
+</xmi:XMI>
